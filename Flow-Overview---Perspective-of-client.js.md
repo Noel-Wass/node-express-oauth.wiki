@@ -16,5 +16,5 @@ These are the values that the authorization-server.js allows the protected-resor
 The value of scope is a random string.  
 **Step 2:**  
 The client.js makes a GET request to the client redirect_uri at http://localhost:9000/callback containing 'code' as a query parameter.  
-This is the code in app.get('/callback',(req, res)=> {} ) is run. At this point the authorization code is known.  
+The 'code' query parameter is the authorization code and will be known at this point. 
 The authorization code is exchanged for an access token using a POST request to the token endpoint. If successful this is followed by a GET request to the user endpoint to retrieve user data using the authorization header: 'Bearer + access_token'. If successful up to this point the protected resource is accessed and the user data is supplied while accessing the resource.  
