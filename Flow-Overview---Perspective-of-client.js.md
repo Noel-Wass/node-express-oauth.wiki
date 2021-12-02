@@ -16,4 +16,6 @@ These are the values that the authorization-server.js allows the protected-resor
 The value of scope is a random string.  
 Step 2:  
 The client.js makes a POST request to the client redirect_uri at http://localhost:9000/callback.  
-The code in app.post('/callback',(req, res)=> {} ) is run.
+The code in app.post('/callback',(req, res)=> {} ) is run.  
+This code is a post request containing 'code' in the request body and an authorization header containing clientId and clientSecret  
+for client authentication.
