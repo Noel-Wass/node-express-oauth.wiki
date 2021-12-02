@@ -15,6 +15,6 @@ The value of 'scope' is 'permission:name permission:date_of_birth'.
 These are the values that the authorization-server.js allows the protected-resorce.js to access from the user-info.js endpoint.  
 The value of scope is a random string.  
 **Step 2:**  
-The client.js makes a POST request to the client redirect_uri at http://localhost:9000/callback.  
-The code in app.post('/callback',(req, res)=> {} ) is run.  
-This code is a post request containing 'code' in the request body and an authorization header containing clientId and clientSecret  for client authentication.
+The client.js makes a GET request to the client redirect_uri at http://localhost:9000/callback containing 'code' as a query parameter.  
+This is the code in app.get('/callback',(req, res)=> {} ) is run.  
+In the body of this method a post request containing 'code' in the request body and an authorization header containing clientId and clientSecret  for client authentication.
