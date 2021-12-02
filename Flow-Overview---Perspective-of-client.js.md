@@ -3,7 +3,7 @@ node client.js
 node authorization-server.js  
 node protected-resource.js  
 
-Step 1:
+**Step 1:**
 User browses to http://localhost:9000/authorize.   
 The code in app.get('/authorize',(re,res)=>{}) is run.   
 This code does a redirection to the authorize endpoint ( config.authorizationEndpoint ) of authorization-server.js.  
@@ -14,7 +14,7 @@ The 'redirect_uri' has value http://localhost:9000/callback and is the redirect_
 The value of 'scope' is 'permission:name permission:date_of_birth'. 
 These are the values that the authorization-server.js allows the protected-resorce.js to access from the user-info.js endpoint.  
 The value of scope is a random string.  
-Step 2:  
+**Step 2:  **
 The client.js makes a POST request to the client redirect_uri at http://localhost:9000/callback.  
 The code in app.post('/callback',(req, res)=> {} ) is run.  
 This code is a post request containing 'code' in the request body and an authorization header containing clientId and clientSecret  
