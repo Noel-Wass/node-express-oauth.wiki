@@ -4,7 +4,7 @@ node authorization-server.js
 node protected-resource..js  
 
 Step 1:
-User browses to http://localhost:/authorize:9000.   
+User browses to http://localhost:9000/authorize.   
 The code in app.get('/authorize',(re,res)=>{}) is run.   
 This code does a redirection to the authorize endpoint ( config.authorizationEndpoint ) of authorization-server.js.  
 The actual value is http://localhost:9001/authorize.  
